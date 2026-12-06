@@ -2,7 +2,7 @@
 
 Open an issue or pull request in this repository. Pull request titles and commit
 subjects must use `feat`, `fix`, or `chore` Conventional Commit prefixes. Every
-commit must include a DCO sign-off.
+commit must include a DCO sign-off, except release commits that the release GitHub App creates.
 
 Before opening a pull request, run:
 
