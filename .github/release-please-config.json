@@ -1,7 +1,6 @@
 {
   "$schema": "https://raw.githubusercontent.com/googleapis/release-please/main/schemas/config.json",
   "bootstrap-sha": "8c6a6bc7c1fe0251cd1e049187232625b4fed141",
-  "signoff": "SHT Bot <61149376+sht-bot@users.noreply.github.com>",
   "packages": {
     ".": {
       "release-type": "go",
