@@ -8,7 +8,7 @@
     "@babel/cli": "^7.24.8",
     "@babel/core": "^7.24.9",
     "@babel/preset-env": "^7.24.8",
-    "@babel/preset-typescript": "^7.24.7",
+    "@babel/preset-typescript": "^7.29.17",
     "@types/fs-extra": "^11.0.4",
     "@types/markdown-it": "^14.1.1",
     "degit": "2.8.4",
